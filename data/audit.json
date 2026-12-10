@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:30:10+00:00",
+  "generated_at": "2026-12-10T11:38:21+00:00",
   "sources": [
     {
       "ad": "Resmî Gazete",
@@ -7,7 +7,7 @@
       "durum": "başarısız",
       "http_status": null,
       "aday": 0,
-      "hata": "400 Client Error: Bad Request for url: http://resmigazete.gov.tr"
+      "hata": "HTTPConnectionPool(host='resmigazete.gov.tr', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='resmigazete.gov.tr', port=80): Failed to resolve 'resmigazete.gov.tr' ([Errno -3] Temporary failur"
     },
     {
       "ad": "Kamu İlan",
