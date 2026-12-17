@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:36:26+00:00",
+  "generated_at": "2026-12-17T11:58:08+00:00",
   "sources": [
     {
       "ad": "Resmî Gazete",
@@ -7,7 +7,7 @@
       "durum": "başarısız",
       "http_status": null,
       "aday": 0,
-      "hata": "HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=20)"
+      "hata": "400 Client Error: Bad Request for url: http://resmigazete.gov.tr"
     },
     {
       "ad": "Kamu İlan",
@@ -44,10 +44,10 @@
     {
       "ad": "MEB Duyurular",
       "url": "https://mebsonuc.meb.gov.tr/",
-      "durum": "başarısız",
-      "http_status": null,
-      "aday": 0,
-      "hata": "HTTPSConnectionPool(host='mebsonuc.meb.gov.tr', port=443): Read timed out. (read timeout=20)"
+      "durum": "başarılı",
+      "http_status": 200,
+      "aday": 2,
+      "hata": null
     },
     {
       "ad": "Sivil Toplumla İlişkiler",
@@ -67,10 +67,10 @@
     }
   ],
   "totals": {
-    "new_candidates": 32,
-    "all_records": 32,
+    "new_candidates": 34,
+    "all_records": 34,
     "published": 0,
-    "review_queue": 32,
+    "review_queue": 34,
     "flagged": 0
   }
 }
