@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:28:44+00:00",
+  "generated_at": "2026-12-20T11:16:29+00:00",
   "sources": [
     {
       "ad": "Resmî Gazete",
@@ -7,7 +7,7 @@
       "durum": "başarısız",
       "http_status": null,
       "aday": 0,
-      "hata": "400 Client Error: Bad Request for url: http://resmigazete.gov.tr"
+      "hata": "HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=20)"
     },
     {
       "ad": "Kamu İlan",
@@ -28,10 +28,10 @@
     {
       "ad": "YÖK Akademik İlanlar",
       "url": "https://www.yok.gov.tr/tr/announcements",
-      "durum": "başarılı",
-      "http_status": 200,
-      "aday": 8,
-      "hata": null
+      "durum": "başarısız",
+      "http_status": null,
+      "aday": 0,
+      "hata": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "ad": "ÖSYM Duyurular",
@@ -67,10 +67,10 @@
     }
   ],
   "totals": {
-    "new_candidates": 34,
-    "all_records": 34,
+    "new_candidates": 26,
+    "all_records": 26,
     "published": 0,
-    "review_queue": 34,
+    "review_queue": 26,
     "flagged": 0
   }
 }
