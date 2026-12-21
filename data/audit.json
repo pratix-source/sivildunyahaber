@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:37:20+00:00",
+  "generated_at": "2026-12-21T23:51:44+00:00",
   "sources": [
     {
       "ad": "Resmî Gazete",
@@ -36,10 +36,10 @@
     {
       "ad": "ÖSYM Duyurular",
       "url": "https://osym.gov.tr/Duyurular/Index",
-      "durum": "başarılı",
-      "http_status": 200,
-      "aday": 8,
-      "hata": null
+      "durum": "başarısız",
+      "http_status": null,
+      "aday": 0,
+      "hata": "HTTPSConnectionPool(host='osym.gov.tr', port=443): Read timed out. (read timeout=20)"
     },
     {
       "ad": "MEB Duyurular",
@@ -67,10 +67,10 @@
     }
   ],
   "totals": {
-    "new_candidates": 34,
-    "all_records": 34,
+    "new_candidates": 26,
+    "all_records": 26,
     "published": 0,
-    "review_queue": 34,
+    "review_queue": 26,
     "flagged": 0
   }
 }
