@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:14:11+00:00",
+  "generated_at": "2026-12-26T03:28:24+00:00",
   "sources": [
     {
       "ad": "Resmî Gazete",
@@ -28,10 +28,10 @@
     {
       "ad": "YÖK Akademik İlanlar",
       "url": "https://www.yok.gov.tr/tr/announcements",
-      "durum": "başarısız",
-      "http_status": null,
-      "aday": 0,
-      "hata": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "durum": "başarılı",
+      "http_status": 200,
+      "aday": 8,
+      "hata": null
     },
     {
       "ad": "ÖSYM Duyurular",
@@ -60,17 +60,17 @@
     {
       "ad": "AB Başkanlığı Duyurular",
       "url": "https://www.ab.gov.tr/42.html",
-      "durum": "başarısız",
-      "http_status": null,
-      "aday": 0,
-      "hata": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "durum": "başarılı",
+      "http_status": 200,
+      "aday": 8,
+      "hata": null
     }
   ],
   "totals": {
-    "new_candidates": 18,
-    "all_records": 18,
+    "new_candidates": 34,
+    "all_records": 34,
     "published": 0,
-    "review_queue": 18,
+    "review_queue": 34,
     "flagged": 0
   }
 }
