@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:31:44+00:00",
+  "generated_at": "2026-12-31T22:53:15+00:00",
   "sources": [
     {
       "ad": "Resmî Gazete",
@@ -71,6 +71,6 @@
     "all_records": 34,
     "published": 0,
     "review_queue": 34,
-    "flagged": 0
+    "flagged": 1
   }
 }
